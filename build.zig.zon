@@ -1,0 +1,10 @@
+.{
+    .name = .zig_nvidia_open,
+    .version = "1.0.0",
+    .minimum_zig_version = "0.15.2",
+    .fingerprint = 0x1601cd7bf81918ae,
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+    },
+}
